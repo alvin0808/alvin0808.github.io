@@ -25,8 +25,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog d posts
 ---
 
-I am a first-year Ph.D. student in **Civil & Environmental Engineering at UCLA**, advised by [**Prof. Chen Tang**](https://chentangmark.github.io/) in the [**Trustworthy Autonomous Mobility Systems (TAMS) Lab**](https://chentangmark.github.io/lab/).
+I am a first-year Ph.D. student in Civil & Environmental Engineering at UCLA, advised by [Prof. Chen Tang](https://chentangmark.github.io/) in the [Trustworthy Autonomous Mobility Systems (TAMS) Lab](https://chentangmark.github.io/lab/).
 
-Previously, I studied **Mechanical Engineering and Computer Science at Seoul National University**, where I had the opportunity to work with [**Prof. Ayoung Kim**](https://ayoungk.github.io/) and [**Prof. Jaesik Park**](https://jaesik.info/). My research experience has spanned robot perception, localization and mapping (SLAM), 3D reconstruction, and multi-sensor integration.
+Previously, I studied Mechanical Engineering and Computer Science at Seoul National University, where I had the opportunity to work with [Prof. Ayoung Kim](https://ayoungk.github.io/) and [Prof. Jaesik Park](https://jaesik.info/). My research experience has spanned robot perception, localization and mapping (SLAM), 3D reconstruction, and multi-sensor integration.
 
-My long-term goal is to develop **trustworthy physical AI** that can perceive, reason, and act safely and reliably in complex real-world environments. I am particularly interested in enabling autonomous systems to learn and adapt their behavior while maintaining robustness and safety.
+My research interests lie in **safe robot learning**, **Real2Sim2Real**, **vision-language-action (VLA) models**, and **agentic AI** for manipulation, navigation, and driving. My long-term goal is to develop trustworthy physical AI that can perceive, reason, and act safely and reliably in complex real-world environments.

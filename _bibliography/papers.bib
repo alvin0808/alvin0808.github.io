@@ -4,12 +4,24 @@
 @string{aps = {American Physical Society,}}
 
 
+@article{Oh2026Seg2Val,
+  title={Seg2Val: Simulation-Augmented Evaluation of Long-Horizon Robot Policies from Short Segments},
+  author={Oh*, Seunghun and Tang, Chen},
+  journal={Robotics: Science and Systems (RSS)},
+  year={2027},
+  note={Under Review},
+  preview={seg2val_overview.png},
+  abstract={Simulation-augmented policy evaluation reduces testing costs by using a few paired evaluations, which run the same scenario in both the target environment and a cheaper surrogate one, to calibrate many surrogate-only evaluations. For scenarios with long goal sequences, existing methods calibrate only the cumulative cost, which leaves each goal's cost and its effect on later goals implicit and requires many paired full rollouts. Therefore, we study how to estimate the long-horizon cost of a given scenario by linking the outcomes of paired and surrogate-only segments that each cover a single goal. Combining them is challenging because executing the same goal from a shared start state can produce different end states across environments, changing the costs of later goals. Our Seg2Val learns the target value function, the expected target cost of the remaining goals, by temporal-difference learning at goal boundaries. Bellman targets, each a segment's observed cost plus the learned value at its end state, chain single-goal segments into long sequences. From paired segments, Seg2Val also learns the gap between the two environments' Bellman targets, which reflects their different end states, and adds it to surrogate-only ones. First, we hypothesize that calibrating each goal's cost and its effect on later goals predicts long-horizon costs more accurately than calibrating cumulative costs at the same target-data budget (H1). With the same full target rollouts, Seg2Val has 2.3--12.5\% lower error than SCAPE across three sim-to-sim domains. Second, we hypothesize that short target executions suffice to predict the costs of long goal sequences never run in the target environment (H2). Trained only on short target executions, Seg2Val outperforms SCAPE trained on full target rollouts at the same budget by 7.7--13.2\% in manipulation and locomotion. We will test both hypotheses on a real quadruped.},
+  selected={true}
+}
+
 @article{Oh2026CleanGuide,
   title={CleanGuide: Clean-Action-Aligned Guidance for Deployment-Time Adaptation of Diffusion Policies},
   author={Oh*, Seunghun and Han, Chong and Tang, Chen},
   journal={IEEE International Conference on Robotics and Automation (ICRA)},
   year={2027},
-  note={Under Review},
+  note={Under Review. Also accepted at CoRL 2026 Workshops (SPAIS, Learn@Deploy).},
+  html={https://arxiv.org/abs/2612.10453},
   preview={Cleanguide_Overview.png},
   abstract={Diffusion policies provide expressive priors over multimodal action chunks, but may be misaligned with deployment-time objectives unseen during training. Gradient-free guidance can adapt a frozen policy to these objectives using only forward cost evaluations. However, guidance operates at intermediate denoising steps, whereas the deployment cost is naturally defined on the rollout induced by an executable clean action chunk. Existing methods bridge this gap with reverse-space guidance proxies that may not faithfully reflect the final clean-action cost. We introduce CleanGuide, a training-free deployment-time adaptation method that resolves this mismatch by deriving its denoising target directly in executable clean-action space, where deployment costs are evaluated. We further introduce a schedule-aware local Gaussian proposal to efficiently generate clean-action candidates online. This clean-action formulation and efficient approximation allow CleanGuide to achieve the strongest overall task performance while enhancing trajectory efficiency and maintaining low inference latency. Across Simple2D, NarrowPassage, and U-trap with unseen obstacles, CleanGuide achieves the highest or tied-highest success rates of 99\%, 89\%, and 100\%, respectively. In 7-DoF Panda motion planning, it achieves 79.4\% success, with 31\% lower per-cycle replanning time and a 20\% lower detour ratio than the strongest baseline. On four MuJoCo residual-reward tasks, CleanGuide achieves the best total return among gradient-free baselines.},
   selected={true}
@@ -57,7 +69,7 @@
   author={Song*, Hyunho and Lee, Dongjae and Oh, Seunghun and Jung, Minwoo and Kim, Ayoung},
   journal={ICRA 2025 Workshop on Future of Construction},
   year={2025},
-  note={Best Paper Award},
+  note={Best Research Award},
   code={https://github.com/Hyunho111/CNS_dataset},
   html={https://arxiv.org/abs/2505.05076},
   preview={icra_ws.png},
